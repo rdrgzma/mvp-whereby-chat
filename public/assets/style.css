@@ -1,0 +1,12 @@
+#chat-messages {
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+iframe.resize {
+    resize: both;
+    min-width: 300px;
+    min-height: 200px;
+    max-width: 100%;
+    max-height: 80vh;
+}
